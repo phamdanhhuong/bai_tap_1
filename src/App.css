@@ -1,0 +1,16 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh; /* chiếm toàn bộ chiều cao màn hình */
+  text-align: center;
+}
+
+.avatar {
+  width: 150px;
+  height: 150px;
+  border-radius: 50%; /* làm ảnh tròn */
+  margin-bottom: 20px;
+  object-fit: cover;
+}
